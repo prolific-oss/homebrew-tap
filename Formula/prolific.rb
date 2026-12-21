@@ -5,23 +5,23 @@ class Prolific < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/prolific-oss/cli/releases/download/v1.3.5/prolific-darwin-arm64"
-      sha256 "33593a7987d048112b860dd1c6f1d0e405f461427288436e4f8d5b4de6518239"
+      url "https://github.com/prolific-oss/cli/releases/download/v1.3.6/prolific-darwin-arm64"
+      sha256 "1b268a3122e6a384c3ef0afb6082e402370f563b320bc200c7cfc6ec1c529ffb"
     end
     on_intel do
-      url "https://github.com/prolific-oss/cli/releases/download/v1.3.5/prolific-darwin-amd64"
-      sha256 "02f4a72ae3f5780861073fae5f14da3f0399fbbe6903b269630e47fdb9bb293c"
+      url "https://github.com/prolific-oss/cli/releases/download/v1.3.6/prolific-darwin-amd64"
+      sha256 "a8d01e2cc7ae275f24ae188af6f4793c1f008d53d364f1957be90f700b204f6d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/prolific-oss/cli/releases/download/v1.3.5/prolific-linux-arm64"
-      sha256 "e5a94f4691b08f7d7fa9380d69d1e3371070a83f9b4d94dd286c5302bab0a45c"
+      url "https://github.com/prolific-oss/cli/releases/download/v1.3.6/prolific-linux-arm64"
+      sha256 "2e6105dc36fb2ee8d59f025dfaa28d012390475bd34896c5b39f28c2efe4048e"
     end
     on_intel do
-      url "https://github.com/prolific-oss/cli/releases/download/v1.3.5/prolific-linux-amd64"
-      sha256 "e3870cfd094ae1de2fdc20410ebf43f5e7e9f33c6b659ada4ae08ce9a9b39f11"
+      url "https://github.com/prolific-oss/cli/releases/download/v1.3.6/prolific-linux-amd64"
+      sha256 "9a8e71f98ebe82a2cf2f5333030a92256b292d17f364f6f43ebcf1c426fbbad3"
     end
   end
 
